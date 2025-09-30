@@ -4,8 +4,9 @@ public class TextNote extends Note {
     public String setTextContent;
     private String textContent;
 
-    public TextNote(String title, String createdDate, String content) {
-        super();
+    public TextNote(String title, String createdDate, String textContent) {
+        super(title, createdDate);
+        this.textContent = textContent;
     }
 
     public String getTextContent() {

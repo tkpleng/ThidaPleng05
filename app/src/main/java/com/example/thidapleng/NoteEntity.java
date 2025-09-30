@@ -6,29 +6,29 @@ import androidx.room.PrimaryKey;
 
 import java.util.Date;
 
-    @Entity(tableName = "notes")
-    public class NoteEntity {
-        @PrimaryKey(autoGenerate = true)
-        public int id;
+@Entity(tableName = "notes")
+public class NoteEntity {
+    @PrimaryKey(autoGenerate = true)
+    public int id;
 
-        @NonNull
-        public String title;
+    @NonNull
+    public String title;
 
-        @NonNull
-        public String type; // "text" หรือ "checklist"
+    @NonNull
+    public String type; // "text" หรือ "checklist"
 
-        public String checklistItemsJson; // null ถ้าเป็น textnote
-        public String content; // null ถ้าเป็น checklist
+    public String checklistItemsJson; // null ถ้าเป็น textnote
+    public String content; // null ถ้าเป็น checklist
 
-        public Date createdDate;
-        public String getCreatedDate;
+    public Date createdDate;
+    public String getCreatedDate;
 
-        public NoteEntity(@NonNull String title, @NonNull String type, String checklistItemsJson, String content, Date createdDate) {
-            this.title = title;
-            this.type = type;
-            this.checklistItemsJson = checklistItemsJson;
-            this.content = content;
-            this.createdDate = createdDate;
-        }
+    public NoteEntity(@NonNull String title, @NonNull String type, String checklistItemsJson, String content, Date createdDate) {
+        this.title = title;
+        this.type = type;
+        this.checklistItemsJson = checklistItemsJson;
+        this.content = content;
+        this.createdDate = createdDate;
     }
+}
 

@@ -7,7 +7,18 @@ public abstract class Note {
     protected String title;
     protected String createdDate;
 
+    public Note(String title, String createdDate) {
+        this.title = title;
+        this.createdDate = createdDate;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public String getCreatedDate() {
+        return createdDate;
+    }
+
     public abstract String getSummary();
-
-
 }

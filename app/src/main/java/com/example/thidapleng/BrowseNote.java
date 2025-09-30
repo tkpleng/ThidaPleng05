@@ -108,7 +108,7 @@ public class BrowseNote extends AppCompatActivity {
                 List<TextNote> notes = response.body();
                 StringBuilder builder = new StringBuilder();
                 for (TextNote n : notes) {
-                    builder.append("Title: ").append(n.getSummary()).append("\n")
+                    builder.append("Title: ").append(n.getTitle()).append("\n")
                             .append("Body: ").append(n.getTextContent()).append("\n\n");
                 }
                 showNoteFromAPI.setText(builder.toString());
